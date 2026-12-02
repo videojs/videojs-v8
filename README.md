@@ -39,9 +39,9 @@ Thanks to the awesome folks over at [Fastly][fastly], there's a free, CDN hosted
 Alternatively, you can include Video.js by getting it from [npm](https://videojs.com/getting-started/#install-via-npm), downloading it from [GitHub releases](https://github.com/videojs/video.js/releases) or by including it via [unpkg](https://unpkg.com) or another JavaScript CDN, like CDNjs.
 
 ```html
-<!-- Include the latest version of Video.js from unpkg CDN -->
-<link href="https://unpkg.com/video.js/dist/video-js.min.css" rel="stylesheet">
-<script src="https://unpkg.com/video.js/dist/video.min.js"></script>
+<!-- Include the latest version of Video.js 8 from unpkg CDN -->
+<link href="https://unpkg.com/video.js@8/dist/video-js.min.css" rel="stylesheet">
+<script src="https://unpkg.com/video.js@8/dist/video.min.js"></script>
 
 <!-- unpkg : use a specific version of Video.js (change the version numbers as necessary) -->
 <link href="https://unpkg.com/video.js@8.24.2/dist/video-js.min.css" rel="stylesheet">
