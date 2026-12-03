@@ -1,6 +1,6 @@
 {
   "Play": "Reproduzir",
-  "Pause": "Parar",
+  "Pause": "Pausar",
   "Replay": "Reiniciar",
   "Current Time": "Tempo Atual",
   "Duration": "Duração",
@@ -16,8 +16,8 @@
   "Playback Rate": "Velocidade de reprodução",
   "Subtitles": "Legendas",
   "subtitles off": "desativar legendas",
-  "Captions": "Anotações",
-  "captions off": "desativar anotações",
+  "Captions": "Legendas para surdos",
+  "captions off": "desativar legendas para surdos",
   "Chapters": "Capítulos",
   "Close Modal Dialog": "Fechar Janela Modal",
   "Descriptions": "Descrições",
@@ -37,7 +37,7 @@
   ", opens captions settings dialog": ", abre janela com definições de legendas",
   ", opens subtitles settings dialog": ", abre janela com definições de legendas",
   ", opens descriptions settings dialog": ", abre janela com definições de descrições",
-  ", selected": ", seleccionado",
-  "Skip backward {1} seconds": "Recuar de {1} segundos",
-  "Skip forward {1} seconds": "Avançar de {1} segundos"
+  ", selected": ", selecionado",
+  "Skip backward {1} seconds": "Recuar {1} segundos",
+  "Skip forward {1} seconds": "Avançar {1} segundos"
 }
